@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+        <AnchorPane id="paneContent"  prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: #ecf0f1;" BorderPane.alignment="CENTER">
+            <children>
+                <VBox alignment="CENTER" spacing="10.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <children>
+                        <Label text="CHÀO MỪNG BẠN ĐẾN VỚI" textFill="#7f8c8d">
+                            <font>
+                                <Font size="20.0" />
+                            </font>
+                        </Label>
+                        <Label style="-fx-font-weight: bold; -fx-font-size: 50px;" text="SNEAKER  NT" textFill="#2c3e50" />
+                        <Separator maxWidth="400.0" prefWidth="200.0" />
+                        <Label text="Hệ thống quản lý kho giày" textFill="#95a5a6">
+                            <font>
+                                <Font name="System Italic" size="16.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </VBox>
+            </children>
+        </AnchorPane>
+

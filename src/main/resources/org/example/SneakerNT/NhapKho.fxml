@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.SneakerNT.Controller.NhapKhoCTL">
+    <children>
+        <VBox id="vbNhapKho" fx:id="vbNhapKho1" spacing="15.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+            <children>
+                <HBox alignment="CENTER_LEFT" prefHeight="70.0" spacing="20.0" style="-fx-background-color: #f8f9fa; -fx-padding: 10; -fx-border-color: #ddd; -fx-border-width: 0 0 1 0;">
+                    <children>
+                        <Label style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2c3e50; -fx-font-family: 'Segoe UI';" text="📥 NHẬP KHO" />
+                        <Region HBox.hgrow="ALWAYS" />
+                        <VBox spacing="2.0">
+                            <children>
+                                <Label text="Nhà cung cấp:" textFill="#7f8c8d"><font><Font name="System Italic" size="12.0" /></font></Label>
+                                <ComboBox fx:id="cbNhaCungCap" prefHeight="30.0" prefWidth="180.0" promptText="Chọn nhà cung cấp..." />
+                            </children>
+                        </VBox>
+                        <VBox spacing="2.0">
+                            <children>
+                                <Label text="Nhân viên thực hiện:" textFill="#7f8c8d"><font><Font name="System Italic" size="12.0" /></font></Label>
+                                <ComboBox fx:id="cbNhanVien" prefHeight="30.0" prefWidth="180.0" promptText="Chọn nhân viên..." />
+                            </children>
+                        </VBox>
+                        <VBox alignment="CENTER_RIGHT">
+                            <children>
+                                <Label text="Mã phiếu nhập:" textFill="#7f8c8d"><font><Font name="System Italic" size="13.0" /></font></Label>
+                                <Label fx:id="lblMaPhieu" text="PN001" textFill="#2980b9"><font><Font name="System Bold" size="18.0" /></font></Label>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+
+                <HBox fx:id="hbNhapKho" spacing="20.0" VBox.vgrow="ALWAYS">
+                    <children>
+                        <!-- CỘT TRÁI: CHỈ GIỮ LẠI Ô NHẬP LIỆU -->
+                        <VBox fx:id="vbNhapKho2" prefWidth="300.0" spacing="15.0" style="-fx-border-color: #ddd; -fx-padding: 15; -fx-border-radius: 5; -fx-background-color: #fcfcfc;">
+                            <children>
+                                <Label style="-fx-font-weight: bold; -fx-text-fill: #34495e;" text="1. Nhập thông tin" />
+
+                                <VBox spacing="5.0">
+                                    <children>
+                                        <Label text="Mã biến thể (Màu/Size):" />
+                                        <TextField fx:id="txtMaBienThe" prefHeight="35.0" promptText="Ví dụ: JD1-RED-42" />
+                                    </children>
+                                </VBox>
+
+                                <VBox spacing="5.0">
+                                    <children>
+                                        <Label text="Số lượng nhập:" />
+                                        <TextField fx:id="txtSoLuongNhap" prefHeight="35.0" promptText="0" />
+                                    </children>
+                                </VBox>
+
+                                <VBox spacing="5.0">
+                                    <children>
+                                        <Label text="Giá nhập gốc (VNĐ):" />
+                                        <TextField fx:id="txtGiaNhap" prefHeight="35.0" promptText="0" />
+                                    </children>
+                                </VBox>
+
+                                <Region VBox.vgrow="ALWAYS" />
+
+                                <Button fx:id="btnThemVaoPhieu" maxWidth="Infinity" prefHeight="45.0" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;" text="THÊM VÀO PHIẾU ➔" />
+                            </children>
+                        </VBox>
+
+                        <VBox fx:id="vbNhapKho3" spacing="10.0" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label style="-fx-font-weight: bold; -fx-text-fill: #34495e;" text="2. Danh sách phiếu nhập tạm thời" />
+                                <TableView fx:id="tableNhapKho" VBox.vgrow="ALWAYS">
+                                    <columns>
+                                        <TableColumn fx:id="colMaBienThe" prefWidth="150.0" text="Mã Biến Thể" />
+                                        <TableColumn fx:id="colSL" prefWidth="100.0" text="Số lượng" />
+                                        <TableColumn fx:id="colDonGia" prefWidth="150.0" text="Đơn Giá" />
+                                        <TableColumn fx:id="colThanhTien" prefWidth="150.0" text="Thành Tiền" />
+                                    </columns>
+                                    <columnResizePolicy>
+                                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                    </columnResizePolicy>
+                                </TableView>
+
+                                <HBox alignment="CENTER_RIGHT" spacing="20.0" style="-fx-background-color: #f8f9fa; -fx-padding: 15; -fx-border-color: #ddd; -fx-border-radius: 5;">
+                                    <children>
+                                        <VBox alignment="CENTER_RIGHT">
+                                            <children>
+                                                <Label text="TỔNG TIỀN NHẬP:" textFill="#7f8c8d" />
+                                                <Label fx:id="lblTongTien" style="-fx-text-fill: #e74c3c; -fx-font-weight: bold; -fx-font-size: 24px;" text="0 VNĐ" />
+                                            </children>
+                                        </VBox>
+                                        <Button fx:id="btnXacNhanNhap" prefHeight="55.0" prefWidth="180.0" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-cursor: hand;" text="XÁC NHẬN NHẬP" />
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

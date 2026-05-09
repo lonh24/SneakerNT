@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane id="paneMain" fx:id="paneSWTrangChu" prefHeight="700.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.SneakerNT.Controller.TrangChuCTL">
+    <left>
+        <VBox id="vbLeft" alignment="TOP_CENTER" prefHeight="700.0" prefWidth="183.0" style="-fx-background-color: #2C3E50;" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+            <children>
+                <ImageView fitHeight="80.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+                    <VBox.margin>
+                        <Insets bottom="15.0" />
+                    </VBox.margin>
+                </ImageView>
+                <Button id="btnDangXuat" fx:id="btnDangXuat" mnemonicParsing="false" prefHeight="35.0" prefWidth="102.0" style="-fx-background-color: #e0e0e0;" text="ĐĂNG XUẤT" textFill="#151515">
+                    <VBox.margin>
+                        <Insets bottom="30.0" />
+                    </VBox.margin>
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Pane prefHeight="45.0" prefWidth="143.0" />
+                <Button id="btnTrangChu" fx:id="btnTrangChu" alignment="BASELINE_LEFT" mnemonicParsing="false" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-cursor: hand; -fx-font-size: 14px;" text="Trang chủ" textFill="#fff8f8">
+                    <VBox.margin>
+                        <Insets bottom="30.0" />
+                    </VBox.margin>
+                </Button>
+                <Button id="btnSanPham" fx:id="btnSanPham" alignment="BASELINE_LEFT" mnemonicParsing="false" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-cursor: hand; -fx-font-size: 14px;" text="Sản Phẩm" textFill="#fcfbfb">
+                    <VBox.margin>
+                        <Insets bottom="30.0" />
+                    </VBox.margin>
+                </Button>
+                <Button id="btnNhapKho" fx:id="btnNhapKho" alignment="BASELINE_LEFT" mnemonicParsing="false" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-cursor: hand; -fx-font-size: 14px;" text="Nhập kho" textFill="WHITE">
+                    <VBox.margin>
+                        <Insets bottom="30.0" />
+                    </VBox.margin>
+                </Button>
+                <Button id="btnXuatKho" fx:id="btnXuatKho" alignment="BASELINE_LEFT" mnemonicParsing="false" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-cursor: hand; -fx-font-size: 14px;" text="Xuất Kho" textFill="WHITE">
+                    <VBox.margin>
+                        <Insets bottom="30.0" />
+                    </VBox.margin>
+                </Button>
+                <Button id="btnNhanSu" fx:id="btnNhanSu" alignment="BASELINE_LEFT" mnemonicParsing="false" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-cursor: hand; -fx-font-size: 14px;" text="Nhân sự" textFill="WHITE">
+                    <VBox.margin>
+                        <Insets bottom="30.0" />
+                    </VBox.margin>
+                </Button>
+                <Button id="btnNhaCC" fx:id="btnNhaCC" alignment="BASELINE_LEFT" mnemonicParsing="false" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-cursor: hand; -fx-font-size: 14px;" text="Nhà cung cấp" textFill="#fff8f8">
+                    <VBox.margin>
+                        <Insets bottom="30.0" />
+                    </VBox.margin>
+                </Button>
+                <Button id="btnBaoCao" fx:id="btnBaoCao" alignment="BASELINE_LEFT" mnemonicParsing="false" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-cursor: hand; -fx-font-size: 14px;" text="Báo cáo" textFill="WHITE" />
+            </children>
+        </VBox>
+    </left>
+
+    <center>
+        <AnchorPane id="paneContent" fx:id="paneMainTT" prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: #ecf0f1;" BorderPane.alignment="CENTER">
+            <children>
+                <VBox alignment="CENTER" spacing="10.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <children>
+                        <Label fx:id="lablecenter" text="CHÀO MỪNG BẠN ĐẾN VỚI" textFill="#7f8c8d">
+                            <font>
+                                <Font size="20.0" />
+                            </font>
+                        </Label>
+                        <Label style="-fx-font-weight: bold; -fx-font-size: 50px;" text="SNEAKER  NT" textFill="#2c3e50" />
+                        <Separator maxWidth="400.0" prefWidth="200.0" />
+                        <Label text="Hệ thống quản lý kho giày" textFill="#95a5a6">
+                            <font>
+                                <Font name="System Italic" size="16.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </VBox>
+            </children>
+        </AnchorPane>
+    </center>
+</BorderPane>

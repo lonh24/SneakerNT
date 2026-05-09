@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.SneakerNT.Controller.BaoCaoCTL">
+    <children>
+        <VBox fx:id="vbBaoCao1" spacing="25.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+            <children>
+                <HBox alignment="CENTER_LEFT">
+                    <children>
+                        <Label style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #2c3e50; -fx-font-family: 'Segoe UI'; -fx-border-color: transparent transparent #3498db transparent; -fx-border-width: 0 0 3 0; -fx-padding: 0 0 5 0;" text="📊 TỔNG QUAN KINH DOANH" />
+                        <Pane HBox.hgrow="ALWAYS" />
+                        <Button fx:id="btnMoTheKho" onAction="#handleOpenTheKho" prefHeight="35.0" prefWidth="200.0" style="-fx-background-color: #34495e; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;" text="📋 CHI TIẾT THẺ KHO" />
+                    </children>
+                </HBox>
+
+                <HBox spacing="20.0">
+                    <children>
+                        <VBox alignment="CENTER" prefHeight="120.0" prefWidth="260.0" style="-fx-background-color: #2980b9; -fx-background-radius: 15;">
+                            <children>
+                                <Label style="-fx-text-fill: white; -fx-font-size: 14px;" text="Hàng Tồn Kho" />
+                                <Label fx:id="lblTongTonKho" style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 24px;" text="1.250" />
+                            </children>
+                        </VBox>
+                        <VBox alignment="CENTER" prefHeight="120.0" prefWidth="260.0" style="-fx-background-color: #27ae60; -fx-background-radius: 15;">
+                            <children>
+                                <Label style="-fx-text-fill: white; -fx-font-size: 14px;" text="Doanh Thu" />
+                                <Label fx:id="lblDoanhThu" style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 24px;" text="450.000.000" />
+                            </children>
+                        </VBox>
+                        <VBox alignment="CENTER" prefHeight="120.0" prefWidth="260.0" style="-fx-background-color: #8e44ad; -fx-background-radius: 15;">
+                            <children>
+                                <Label style="-fx-text-fill: white; -fx-font-size: 14px;" text="Đơn Hàng" />
+                                <Label fx:id="lblSoDonHang" style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 24px;" text="85" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+
+                <VBox spacing="10.0" style="-fx-background-color: white; -fx-padding: 15; -fx-border-color: #ddd; -fx-border-radius: 10; -fx-background-radius: 10;" VBox.vgrow="ALWAYS">
+                    <children>
+                        <Label style="-fx-font-weight: bold; -fx-font-size: 16px;" text="Thống kê số lượng hàng tồn theo Size" />
+                        <BarChart fx:id="bcSize" legendVisible="false" VBox.vgrow="ALWAYS">
+                            <xAxis>
+                                <CategoryAxis label="Kích cỡ (Size)" side="BOTTOM" />
+                            </xAxis>
+                            <yAxis>
+                                <NumberAxis label="Số lượng (Đôi)" side="LEFT" />
+                            </yAxis>
+                        </BarChart>
+                    </children>
+                </VBox>
+
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
